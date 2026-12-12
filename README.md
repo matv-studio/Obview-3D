@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="crates/obv-ui/assets/images/obview-sombre.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="crates/obv-ui/assets/images/obview-clair.svg">
     <img src="crates/obv-ui/assets/images/obview-clair.svg" width="104" height="104" alt="Obview 3D">
   </picture>
 </p>
