@@ -89,6 +89,11 @@ Mis à jour : 25/11/2026.
 - D-42 : multivue (onglet glissé dans la vue avec accroche et contour, quatre vues au plus, séparateurs,
   dispositions, caméras liées par L, sélection liée, onglets reliés dans la barre).
 - D-43 : icônes revues (14).
+- README en anglais (12/12/2026) : captures du thème sombre en anglais dans `docs/readme/` (WebP 1920 × 1080,
+  animation d'orbite `hero.webp` de 48 images) prises avec le binaire 0.4.0 publié sous Xvfb à l'échelle 2
+  (`WINIT_X11_SCALE_FACTOR=2`, fenêtre 3840 × 2160) ; modèles Khronos glTF Sample Assets en CC0 / CC BY 4.0
+  (crédits dans le README) et lampe de bureau STEP originale faite avec CadQuery (19 pièces nommées et colorées).
+  Modèles écartés : ceux avec logo (Khronos, Microsoft) ou licence NC (DamagedHelmet).
 - Étude préalable (« STL Remesh ») et analyse des fichiers d'essai de l'utilisateur : voir D-07.
 
 ## Prochaines étapes
@@ -101,6 +106,9 @@ Mis à jour : 25/11/2026.
    la machine virtuelle (pas de Metal 4) ; premier essai à faire par l'utilisateur. Bascule de moteur à chaud vérifiée seulement dans les
    essais. Ensuite : réglage de la finesse du maillage STEP ; arbre d'assemblage (chemins lus, pas encore
    affichés) ; Linux à discuter.
+01. Matériaux relevés pendant les captures du README : `emissiveTexture` est lu (`obv-io`) mais pas appliqué au
+   rendu (le facteur émissif s'ajoute partout : modèle Lantern tout blanc) ; transmission non prise en charge
+   (verres opaques blancs : ChronographWatch, CarConcept, ToyCar).
 1. Rendu : ombres portées (ombre de contact au sol, ombres du soleil), textures normales et occlusion des
    fichiers, occlusion ambiante ; contour de la sélection.
 2. Menu contextuel de la vue (isoler, masquer, cadrer).

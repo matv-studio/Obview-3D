@@ -93,7 +93,7 @@ Dépôt
 - `crates/obv-build` : compilation des nuanceurs (SPIR-V, et variantes OpenGL `*.gl` pour obv-render et obv-ui).
 - `crates/obv-io`, `crates/obv-mesh` : lecteurs des maillages, moteur de conversion ; voir `docs/ARCHITECTURE.md`.
 - `apps/obview` : l'application.
-- `docs/` : `ETAT.md`, `DECISIONS.md`, `ARCHITECTURE.md`.
+- `docs/` : `ETAT.md`, `DECISIONS.md`, `ARCHITECTURE.md` ; `docs/readme/` : images du README (thème sombre, anglais).
 - `tools/` : vérification (`verify.sh`), OpenCASCADE (`occt.sh`), Draco (`draco.sh`), SDK Vulkan
   (`macos-sdk.sh`, `linux-sdk.sh`), Inno Setup (`inno.ps1`), paquets (`macos-app.sh`, `macos-dmg.sh`,
   `linux-package.sh` ; `APPIMAGETOOL=none` : .deb seul, l'outil AppImage téléchargé est refusé dans la session),
